@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "959681131453",
+    "project_id": "recepti-app-ffcaa",
+    "storage_bucket": "recepti-app-ffcaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959681131453:android:55a03fa65b2b06fcca58d4",
+        "android_client_info": {
+          "package_name": "com.example.recepti_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoklwvQpTD1nLZZqNn9F67TrWDv2p4Jpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

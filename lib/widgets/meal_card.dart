@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../models/meal.dart';
+import 'favorite_button.dart';
 
 class MealCard extends StatelessWidget {
   final Meal meal;
@@ -18,10 +19,20 @@ class MealCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Expanded(
-              child: Image.network(
-                meal.imageUrl,
-                fit: BoxFit.cover,
-                webHtmlElementStrategy: WebHtmlElementStrategy.fallback,
+              child: Stack(
+                fit: StackFit.expand,
+                children: [
+                  Image.network(
+                    meal.imageUrl,
+                    fit: BoxFit.cover,
+                    webHtmlElementStrategy: WebHtmlElementStrategy.fallback,
+                  ),
+                  Positioned(
+                    top: 4,
+                    right: 4,
+                    child: FavoriteButton(meal: meal),
+                  ),
+                ],
               ),
             ),
             Padding(

@@ -27,3 +27,4 @@
 ![Рандом рецепт](screenshots_lab3/5.png)
 ![Дозвола за нотификации](screenshots_lab3/6.png)
 ![Нотификација](screenshots_lab3/7.png)
+![Закажана дневна нотификација](screenshots_lab3/8.png)
